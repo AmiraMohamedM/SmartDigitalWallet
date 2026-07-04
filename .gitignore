@@ -1,0 +1,39 @@
+## .NET
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.DotSettings.user
+
+## Logs
+Logs/
+*.log
+
+## Secrets (never commit real secrets)
+appsettings.Production.json
+**/secrets.json
+*.pfx
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## Test results
+TestResults/
+*.trx
